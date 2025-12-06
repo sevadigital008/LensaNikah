@@ -1,0 +1,7 @@
+{
+  "name": "LensaNikah AI",
+  "description": "Smart wedding photography assistant that captures, analyzes using Gemini AI, and auto-syncs photos to cloud storage in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
